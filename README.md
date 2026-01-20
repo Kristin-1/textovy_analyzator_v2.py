@@ -5,8 +5,7 @@
 
 🧩 O projektu
 
-Tento projekt vzniká jako součást mé cesty z výroby do datové práce a programování.Studuji kurz Datový analytik s Pythonem a postupně si stavím vlastní malé projekty,
-na kterých se učím logiku programování, práci s daty a tvorbu uživatelských rozhraní.
+Tento projekt vzniká jako součást mé cesty z výroby do datové práce a programování. Studuji kurz Datový analytik s Pythonem a postupně si stavím vlastní malé projekty, na kterých se učím logiku programování, práci s daty a tvorbu uživatelských rozhraní.
 
 Textový analyzátor je můj praktický studijní projekt, který kombinuje:
 
